@@ -1,5 +1,5 @@
 Name:           dtkcommon
-Version:        6.7.54
+Version:        6.7.55
 Release:        1%{?dist}
 Summary:        dtk common files
 License:        LGPLv3+
